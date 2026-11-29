@@ -4,6 +4,7 @@ import Experience from "./components/Experience/Experience";
 import Footer from "./components/Footer/Footer";
 import Home from "./components/Home/Home";
 import Navbar from "./components/Navbar/Navbar";
+import Projects from "./components/Projects/Projects";
 
 function App() {
   return <div className= "bg-[#171d32] h-auto w-full overflow-hidden">
@@ -11,6 +12,7 @@ function App() {
     <Home />
     <About />
     <Experience />
+    <Projects />
     <Certificate />
     <Footer />
   </div>;
